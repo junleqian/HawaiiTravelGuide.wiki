@@ -41,7 +41,7 @@
 |[Molokini Crater Snorkling](https://www.tripadvisor.com/Attraction_Review-g29220-d153836-Reviews-Molokini_Crater-Maui_Hawaii.html)| 0.5 |
 
 
-# 行程
+# 行程 （9天8夜）
 ## 1月5日 (12:50pm到达)
 
 ## 1月6日
