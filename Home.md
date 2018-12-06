@@ -15,7 +15,7 @@
 2. [鲨鱼笼](https://sharktourshawaii.com/)
 ## 火奴鲁鲁估时
 | Tourist Site | Time Estimate (天）           |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|
 | [Waikiki Beach](https://www.tripadvisor.com/Attraction_Review-g60982-d254540-Reviews-Waikiki_Beach-Honolulu_Oahu_Hawaii.html)， town shopping    | 1 |
 | 恐龙湾 (Hanauma Bay), [Diamond Head State Monument](https://www.tripadvisor.com/Attraction_Review-g60982-d107673-Reviews-Diamond_Head_State_Monument-Honolulu_Oahu_Hawaii.html)     | 1 |
 | [Pearl Harbor](https://www.tripadvisor.com/Attraction_Review-g60982-d104662-Reviews-Pearl_Harbor_WW_II_Valor_in_the_Pacific_National_Monument-Honolulu_Oahu_Hawaii.html), [USS Arizona Memorial](https://www.tripadvisor.com/Attraction_Review-g60982-d104386-Reviews-USS_Arizona_Memorial-Honolulu_Oahu_Hawaii.html) | 1      |
@@ -43,3 +43,19 @@
 
 # 行程
 ## 1月5日 (12:50pm到达)
+
+## 1月6日
+
+## 1月7日
+
+## 1月8日
+
+## 1月9日
+
+## 1月10日
+
+## 1月11日
+
+## 1月12日
+
+## 1月13日 （4:10pm登记）
