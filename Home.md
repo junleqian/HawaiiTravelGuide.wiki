@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/junleqian/HawaiiTravelGuide/master/Original_Logo_1024x1024.jpg)
+![](https://raw.githubusercontent.com/junleqian/HawaiiTravelGuide/master/17927109115d5fe44bc851b89fa505c8.jpg)
 # 景点
 ## 火奴鲁鲁南
 1. [Waikiki Beach](https://www.tripadvisor.com/Attraction_Review-g60982-d254540-Reviews-Waikiki_Beach-Honolulu_Oahu_Hawaii.html)
