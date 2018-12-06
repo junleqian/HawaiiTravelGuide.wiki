@@ -47,14 +47,16 @@
 * [Waikiki Beach](https://www.tripadvisor.com/Attraction_Review-g60982-d254540-Reviews-Waikiki_Beach-Honolulu_Oahu_Hawaii.html)
 * Town Shopping
 ## 1月6日
-* 
-* 
+* [Pearl Harbor](https://www.tripadvisor.com/Attraction_Review-g60982-d104662-Reviews-Pearl_Harbor_WW_II_Valor_in_the_Pacific_National_Monument-Honolulu_Oahu_Hawaii.html), [USS Arizona Memorial](https://www.tripadvisor.com/Attraction_Review-g60982-d104386-Reviews-USS_Arizona_Memorial-Honolulu_Oahu_Hawaii.html)
+
 ## 1月7日
-
+* [Polynesian Cultural Village (北部，民族文化村)](https://www.tripadvisor.com/Attraction_Review-g60656-d1083842-Reviews-Polynesian_Cultural_Center-Laie_Oahu_Hawaii.html)
 ## 1月8日
-
+* [鲨鱼笼](https://sharktourshawaii.com/)
+* Dole Plantation
 ## 1月9日
-
+* 恐龙湾 (Hanauma Bay)
+* [Diamond Head State Monument](https://www.tripadvisor.com/Attraction_Review-g60982-d107673-Reviews-Diamond_Head_State_Monument-Honolulu_Oahu_Hawaii.html) 
 ## 1月10日
 ***
 ## 1月11日
