@@ -12,8 +12,6 @@
 8. Dole Plantation
 9. [Monoa Falls (Optional)](https://www.tripadvisor.com/Attraction_Review-g60982-d561035-Reviews-Manoa_Falls-Honolulu_Oahu_Hawaii.html)
 
-### 毛伊岛 Maui
-
 ### 火奴鲁鲁北
 1. [Polynesian Cultural Village (北部，民族文化村)](https://www.tripadvisor.com/Attraction_Review-g60656-d1083842-Reviews-Polynesian_Cultural_Center-Laie_Oahu_Hawaii.html)
 2. [鲨鱼笼](https://sharktourshawaii.com/)
@@ -28,6 +26,21 @@
 |[鲨鱼笼](https://sharktourshawaii.com/), Dole Plantation| 0.875 |
 | [Monoa Falls (Optional)](https://www.tripadvisor.com/Attraction_Review-g60982-d561035-Reviews-Manoa_Falls-Honolulu_Oahu_Hawaii.html) | 0.5 |
 
+### 茂宜岛 Maui
+1. [Makena Beach](https://www.tripadvisor.com/Attraction_Review-g609129-d153834-Reviews-Makena_Beach-Wailea_Maui_Hawaii.html)
+2. [Road to Hana](https://www.tripadvisor.com/Attraction_Review-g29220-d106115-Reviews-Hana_Highway_Road_to_Hana-Maui_Hawaii.html)
+3. [Haleakala National Park](https://www.tripadvisor.com/Attraction_Review-g60633-d2077822-Reviews-Haleakala_National_Park-Kula_Maui_Hawaii.html), [Bamboo Forest](https://www.tripadvisor.com/Attraction_Review-g29220-d108176-Reviews-Bamboo_Forest-Maui_Hawaii.html)
+4. [Ka'anapali Beach](https://www.tripadvisor.com/Attraction_Review-g60634-d260002-Reviews-Ka_anapali_Beach-Lahaina_Maui_Hawaii.html)
+5. [Molokini Crater Snorkling](https://www.tripadvisor.com/Attraction_Review-g29220-d153836-Reviews-Molokini_Crater-Maui_Hawaii.html)
+
+
+| Tourist Site | Time Estimate (天）           |
+| ------------- |:---------------------------:|
+| [Makena Beach](https://www.tripadvisor.com/Attraction_Review-g609129-d153834-Reviews-Makena_Beach-Wailea_Maui_Hawaii.html) | 0.5 |
+| [Road to Hana](https://www.tripadvisor.com/Attraction_Review-g29220-d106115-Reviews-Hana_Highway_Road_to_Hana-Maui_Hawaii.html) | 1 |
+|[Haleakala National Park](https://www.tripadvisor.com/Attraction_Review-g60633-d2077822-Reviews-Haleakala_National_Park-Kula_Maui_Hawaii.html), [Bamboo Forest](https://www.tripadvisor.com/Attraction_Review-g29220-d108176-Reviews-Bamboo_Forest-Maui_Hawaii.html)|1|
+|[Ka'anapali Beach](https://www.tripadvisor.com/Attraction_Review-g60634-d260002-Reviews-Ka_anapali_Beach-Lahaina_Maui_Hawaii.html) | 0.5 |
+|[Molokini Crater Snorkling](https://www.tripadvisor.com/Attraction_Review-g29220-d153836-Reviews-Molokini_Crater-Maui_Hawaii.html)| 0.5 |
 
 
 
