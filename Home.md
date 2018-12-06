@@ -59,8 +59,11 @@
 * 恐龙湾 (Hanauma Bay)
 * [Diamond Head State Monument](https://www.tripadvisor.com/Attraction_Review-g60982-d107673-Reviews-Diamond_Head_State_Monument-Honolulu_Oahu_Hawaii.html) 
 ## `**1月10日**`
+* 飞行 (40 分钟）
+* Check-in
+* 
 ## 1月11日
-
+* [Road to Hana](https://www.tripadvisor.com/Attraction_Review-g29220-d106115-Reviews-Hana_Highway_Road_to_Hana-Maui_Hawaii.html)
 ## 1月12日
-
+* [Haleakala National Park](https://www.tripadvisor.com/Attraction_Review-g60633-d2077822-Reviews-Haleakala_National_Park-Kula_Maui_Hawaii.html), [Bamboo Forest](https://www.tripadvisor.com/Attraction_Review-g29220-d108176-Reviews-Bamboo_Forest-Maui_Hawaii.html)
 ## 1月13日 （4:10pm登记）
