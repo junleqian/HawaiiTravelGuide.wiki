@@ -43,9 +43,12 @@
 
 # 行程 （9天8夜）
 ## 1月5日 (12:50pm到达)
-
+* Hotel Check-in
+* [Waikiki Beach](https://www.tripadvisor.com/Attraction_Review-g60982-d254540-Reviews-Waikiki_Beach-Honolulu_Oahu_Hawaii.html)
+* Town Shopping
 ## 1月6日
-
+* 
+* 
 ## 1月7日
 
 ## 1月8日
@@ -53,7 +56,7 @@
 ## 1月9日
 
 ## 1月10日
-
+***
 ## 1月11日
 
 ## 1月12日
