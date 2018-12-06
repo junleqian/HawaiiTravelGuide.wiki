@@ -63,7 +63,7 @@
 * Check-in
 * [Makena Beach](https://www.tripadvisor.com/Attraction_Review-g609129-d153834-Reviews-Makena_Beach-Wailea_Maui_Hawaii.html)
 ## 1月11日
-* [Road to Hana](https://www.tripadvisor.com/Attraction_Review-g29220-d106115-Reviews-Hana_Highway_Road_to_Hana-Maui_Hawaii.html)
+* [Haleakala National Park](https://www.tripadvisor.com/Attraction_Review-g60633-d2077822-Reviews-Haleakala_National_Park-Kula_Maui_Hawaii.html)
 ## 1月12日
-* [Haleakala National Park](https://www.tripadvisor.com/Attraction_Review-g60633-d2077822-Reviews-Haleakala_National_Park-Kula_Maui_Hawaii.html), [Bamboo Forest](https://www.tripadvisor.com/Attraction_Review-g29220-d108176-Reviews-Bamboo_Forest-Maui_Hawaii.html)
+* [Road to Hana](https://www.tripadvisor.com/Attraction_Review-g29220-d106115-Reviews-Hana_Highway_Road_to_Hana-Maui_Hawaii.html), [Bamboo Forest](https://www.tripadvisor.com/Attraction_Review-g29220-d108176-Reviews-Bamboo_Forest-Maui_Hawaii.html)
 ## 1月13日 （4:10pm登记）
